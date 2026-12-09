@@ -1,5 +1,5 @@
 {% set name = "dataframe-timeseries-mon" %}
-{% set version = "1.0.1" %}
+{% set version = "1.0.2" %}
 
 package:
   name: {{ name }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/dataframe_timeseries_mon-{{ version }}.tar.gz
-  sha256: c1bbd0e3823d0df184a03e0d30f190fe8c2bbf2cb1507a080d578fa36314e477
+  sha256: 304fe4ad41096c18664bcf2f2cbcfeb714451c66c09077eecde94f8b3e4ab9c3
 
 build:
   noarch: python
