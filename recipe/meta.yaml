@@ -28,7 +28,7 @@ test:
     - dataframe_timeseries_mon
     - alerting_subsystem
     - PBM_SUPPORT_DF_WINDOW
-    source_files:
+  source_files:
     - tests/test_window.py
     - tests/test_release.py
   commands:
