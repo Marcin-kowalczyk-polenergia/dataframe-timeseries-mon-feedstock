@@ -21,7 +21,7 @@ requirements:
     - setuptools >=77.0.3
   run:
     - python >={{ python_min }}
-    - pandas >=2.0
+    - pandas >=2.2.2
 
 test:
   imports:
@@ -38,7 +38,7 @@ test:
       --deselect=tests/test_release.py::test_unpacked_imports
   requires:
     - python {{ python_min }}
-    - pandas >=2.0
+    - pandas >=2.2.2
     - pip
     - pytest
 
