@@ -28,11 +28,14 @@ test:
     - dataframe_timeseries_mon
     - alerting_subsystem
     - PBM_SUPPORT_DF_WINDOW
-  source_files:
+    source_files:
     - tests/test_window.py
+    - tests/test_release.py
   commands:
     - pip check
-    - python -m pytest -q tests/test_window.py
+    - >-
+      python -m pytest -q tests/test_window.py tests/test_release.py
+      --deselect=tests/test_release.py::test_unpacked_imports
   requires:
     - python {{ python_min }}
     - pandas >=2.0
